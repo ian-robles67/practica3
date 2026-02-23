@@ -1,0 +1,11 @@
+C:\IAN 25113\practica3-2\practica3-2\obj\Debug\practica3_2.Form1.resources
+C:\IAN 25113\practica3-2\practica3-2\obj\Debug\practica3_2.Resources.resources
+C:\IAN 25113\practica3-2\practica3-2\obj\Debug\practica3-2.vbproj.GenerateResource.cache
+C:\IAN 25113\practica3-2\practica3-2\obj\Debug\practica3-2.vbproj.CoreCompileInputs.cache
+C:\IAN 25113\practica3-2\practica3-2\bin\Debug\practica3-2.exe.config
+C:\IAN 25113\practica3-2\practica3-2\bin\Debug\practica3-2.exe
+C:\IAN 25113\practica3-2\practica3-2\bin\Debug\practica3-2.pdb
+C:\IAN 25113\practica3-2\practica3-2\bin\Debug\practica3-2.xml
+C:\IAN 25113\practica3-2\practica3-2\obj\Debug\practica3-2.exe
+C:\IAN 25113\practica3-2\practica3-2\obj\Debug\practica3-2.xml
+C:\IAN 25113\practica3-2\practica3-2\obj\Debug\practica3-2.pdb
